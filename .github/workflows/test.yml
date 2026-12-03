@@ -32,6 +32,10 @@ jobs:
           cp -R Formula "${tapdir}/"
           ls -l "${tapdir}/Formula"
 
+      # Homebrew refuses to load a formula from a tap it has not been told to trust.
+      - name: Trust this tap
+        run: brew trust mskazemi/kube-q
+
       - name: Audit
         run: brew audit --strict --online mskazemi/kube-q/kube-q
 

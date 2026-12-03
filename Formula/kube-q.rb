@@ -5,7 +5,7 @@ class KubeQ < Formula
   homepage "https://github.com/MSKazemi/kubeintellect"
   url "https://files.pythonhosted.org/packages/68/33/f26fe8f034a0de7a9a72da43112f05b96d596d345a2ed15dcf5c04a6e929/kube_q-1.6.3.tar.gz"
   sha256 "5a861b47776820f92e893e296f69326fa1c10b9f27fdb7c83358724433a7ef94"
-  license "AGPL-3.0-or-later"
+  license "MIT"
 
   depends_on "maturin" => :build
   depends_on "rust" => :build

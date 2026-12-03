@@ -94,6 +94,11 @@ jobs:
           cp -R Formula "${tapdir}/"
           ls -l "${tapdir}/Formula"
 
+      # Homebrew refuses to load a formula from a tap it has not been told to trust.
+      - name: Trust this tap
+        if: steps.v.outputs.changed == 'true'
+        run: brew trust mskazemi/kube-q
+
       # Best effort: dependency pins drift as upstream releases, but a stale
       # resource block still installs, so this must not fail the bump.
       - name: Refresh Python resource blocks
