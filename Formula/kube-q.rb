@@ -3,9 +3,9 @@ class KubeQ < Formula
 
   desc "Interactive CLI to chat with your Kubernetes cluster via an AI backend"
   homepage "https://github.com/MSKazemi/kubeintellect"
-  url "https://files.pythonhosted.org/packages/68/33/f26fe8f034a0de7a9a72da43112f05b96d596d345a2ed15dcf5c04a6e929/kube_q-1.6.3.tar.gz"
-  sha256 "5a861b47776820f92e893e296f69326fa1c10b9f27fdb7c83358724433a7ef94"
-  license "AGPL-3.0-or-later"
+  url "https://files.pythonhosted.org/packages/17/b2/4a256fd4f6b493ea2b02d0e1c1c0744607cf1b847996152bbb6d2b519f14/kube_q-1.7.0.tar.gz"
+  sha256 "c99e2b83dc7c6ce394973dd924aaeee5343cc25daec26274fcbbe10c09b345d8"
+  license "MIT"
 
   depends_on "maturin" => :build
   depends_on "rust" => :build
@@ -46,8 +46,8 @@ class KubeQ < Formula
   end
 
   resource "ki-protocol" do
-    url "https://files.pythonhosted.org/packages/88/61/0c7927630aa8300d098a7614fa145395aa19a66b32358a9c345a58aa31a7/ki_protocol-1.0.0.tar.gz"
-    sha256 "d9034acf8a3997d77fe476da80435e47b478a6ebb09d535e720f96016e456737"
+    url "https://files.pythonhosted.org/packages/4d/2d/5cff8cba048503761da464a7afce1f8bb22a0189942e2bb4eb5fbb889451/ki_protocol-1.2.0.tar.gz"
+    sha256 "476447f39dab69071f05b2c1551b1bdffbccb8f8ce111a4d57e584423c466d15"
   end
 
   resource "markdown-it-py" do
@@ -66,18 +66,18 @@ class KubeQ < Formula
   end
 
   resource "pydantic" do
-    url "https://files.pythonhosted.org/packages/18/a5/b60d21ac674192f8ab0ba4e9fd860690f9b4a6e51ca5df118733b487d8d6/pydantic-2.13.4.tar.gz"
-    sha256 "c40756b57adaa8b1efeeced5c196f3f3b7c435f90e84ea7f443901bec8099ef6"
+    url "https://files.pythonhosted.org/packages/b4/fc/1203d011145c98ddce3cd2f505bb54375ef8d43223053df6bfcf3c746f46/pydantic-2.14.3.tar.gz"
+    sha256 "1054f237f4d4733e5a30e1e2333bd33a2004ab9ab1510bd053a9a31bb48e232d"
   end
 
   resource "pydantic-core" do
-    url "https://files.pythonhosted.org/packages/9d/56/921726b776ace8d8f5db44c4ef961006580d91dc52b803c489fafd1aa249/pydantic_core-2.46.4.tar.gz"
-    sha256 "62f875393d7f270851f20523dd2e29f082bcc82292d66db2b64ea71f64b6e1c1"
+    url "https://files.pythonhosted.org/packages/9c/0f/34f9ce4ba701dd0b815033ef94d99b56f66200e578ee6052aa3ac26f064e/pydantic_core-2.50.4.tar.gz"
+    sha256 "aead3b74b68396bf0feab5d57e050b730ded7df55853c1e048a87e00aaf033c6"
   end
 
   resource "pygments" do
-    url "https://files.pythonhosted.org/packages/c3/b2/bc9c9196916376152d655522fdcebac55e66de6603a76a02bca1b6414f6c/pygments-2.20.0.tar.gz"
-    sha256 "6757cd03768053ff99f3039c1a36d6c0aa0b263438fcab17520b30a303a82b5f"
+    url "https://files.pythonhosted.org/packages/49/2e/ced460408999b33da6b31b0021b0f37d329e202d4169aeb164493778f25b/pygments-2.21.0.tar.gz"
+    sha256 "610ca751c9bc2492b38eb9a38a7fbc93edbbb2d7182edaf34e66ae493dee5c8c"
   end
 
   resource "pyyaml" do
@@ -96,8 +96,8 @@ class KubeQ < Formula
   end
 
   resource "typing-inspection" do
-    url "https://files.pythonhosted.org/packages/55/e3/70399cb7dd41c10ac53367ae42139cf4b1ca5f36bb3dc6c9d33acdb43655/typing_inspection-0.4.2.tar.gz"
-    sha256 "ba561c48a67c5958007083d386c3295464928b01faa735ab8547c5692e87f464"
+    url "https://files.pythonhosted.org/packages/a3/26/b09b8010994eccc3c09092e6b34058f36a460eea2d4c3e8b910c695975a0/typing_inspection-0.4.4.tar.gz"
+    sha256 "547274fa6b0a561ccf549cc9524b999a578e737d015d8709d021f9d0d13bea47"
   end
 
   resource "wcwidth" do

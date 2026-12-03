@@ -10,9 +10,9 @@ brew install kube-q
 kq --version
 ```
 
-`kq` is a client: it talks over HTTPS to a KubeIntellect server that you
-self-host. Point it at one with `KUBE_Q_URL` (and `KUBE_Q_API_KEY` if the server
-has auth enabled), then run `kq`.
+`kq` is a client for a KubeIntellect server that you self-host. It connects to
+`http://localhost:8000` by default; set `KUBE_Q_URL` for another host (and
+`KUBE_Q_API_KEY` if the server has auth enabled), then run `kq`.
 
 Deploy a server with the Helm chart:
 
@@ -26,7 +26,6 @@ helm install kubeintellect oci://ghcr.io/mskazemi/charts/kubeintellect \
 | Method | Command |
 |---|---|
 | pipx / uv (any OS with Python) | `pipx install kube-q` or `uv tool install kube-q` |
-| kubectl plugin | `kubectl krew install kq` |
 | Standalone binary | Download from the [releases](https://github.com/MSKazemi/kubeintellect/releases) |
 
 ## How this tap stays current
@@ -41,7 +40,7 @@ right but cannot be installed.
 Source of truth for the formula is this repository. Issues and pull requests
 belong on the [main repo](https://github.com/MSKazemi/kubeintellect/issues).
 
-Licensed AGPL-3.0-or-later, matching the software it installs.
+The software this formula installs is MIT licensed. The files of this tap are covered by [`LICENSE`](LICENSE).
 
 <!-- legal-notice: start -->
 ### Legal notice and responsible use

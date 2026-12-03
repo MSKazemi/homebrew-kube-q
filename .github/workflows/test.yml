@@ -32,11 +32,21 @@ jobs:
           cp -R Formula "${tapdir}/"
           ls -l "${tapdir}/Formula"
 
+      # Homebrew refuses to load a formula from a tap it has not been told to trust.
+      - name: Trust this tap
+        run: brew trust mskazemi/kube-q
+
       - name: Audit
         run: brew audit --strict --online mskazemi/kube-q/kube-q
 
       - name: Build from source
         run: brew install --build-from-source mskazemi/kube-q/kube-q
+
+      # Resources install without dependency resolution, so a stale pin still builds
+      # and answers --version. This is what catches it.
+      - name: Dependencies satisfy the package
+        run: |
+          "$(brew --prefix kube-q)/libexec/bin/python" .github/check_formula_deps.py
 
       - name: Run it
         run: |
