@@ -3,8 +3,8 @@ class KubeQ < Formula
 
   desc "Interactive CLI to chat with your Kubernetes cluster via an AI backend"
   homepage "https://github.com/MSKazemi/kubeintellect"
-  url "https://files.pythonhosted.org/packages/68/33/f26fe8f034a0de7a9a72da43112f05b96d596d345a2ed15dcf5c04a6e929/kube_q-1.6.3.tar.gz"
-  sha256 "5a861b47776820f92e893e296f69326fa1c10b9f27fdb7c83358724433a7ef94"
+  url "https://files.pythonhosted.org/packages/17/b2/4a256fd4f6b493ea2b02d0e1c1c0744607cf1b847996152bbb6d2b519f14/kube_q-1.7.0.tar.gz"
+  sha256 "c99e2b83dc7c6ce394973dd924aaeee5343cc25daec26274fcbbe10c09b345d8"
   license "MIT"
 
   depends_on "maturin" => :build
