@@ -46,7 +46,7 @@ jobs:
       # and answers --version. This is what catches it.
       - name: Dependencies satisfy the package
         run: |
-          "$(brew --prefix kube-q)/libexec/bin/python" -m pip check
+          "$(brew --prefix kube-q)/libexec/bin/python" .github/check_formula_deps.py
 
       - name: Run it
         run: |

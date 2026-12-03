@@ -129,7 +129,7 @@ jobs:
           kq --version
           kq --help > /dev/null
           # Resources install without dependency resolution; refuse a stale pin.
-          "$(brew --prefix kube-q)/libexec/bin/python" -m pip check
+          "$(brew --prefix kube-q)/libexec/bin/python" .github/check_formula_deps.py
           echo "Installed and runnable: $(kq --version)"
 
       - name: Commit
