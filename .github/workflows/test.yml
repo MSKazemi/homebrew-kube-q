@@ -42,6 +42,12 @@ jobs:
       - name: Build from source
         run: brew install --build-from-source mskazemi/kube-q/kube-q
 
+      # Resources install without dependency resolution, so a stale pin still builds
+      # and answers --version. This is what catches it.
+      - name: Dependencies satisfy the package
+        run: |
+          "$(brew --prefix kube-q)/libexec/bin/python" -m pip check
+
       - name: Run it
         run: |
           kq --version

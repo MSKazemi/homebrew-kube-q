@@ -107,6 +107,8 @@ jobs:
         env:
           HOMEBREW_NO_INSTALL_FROM_API: "1"
         run: |
+          # Without the API, formulae are read from this tap; fetch it before they are needed.
+          brew tap --force homebrew/core
           tapdir="$(brew --repository)/Library/Taps/mskazemi/homebrew-kube-q"
           if brew update-python-resources mskazemi/kube-q/kube-q; then
             cp "${tapdir}/Formula/kube-q.rb" Formula/kube-q.rb
@@ -126,6 +128,8 @@ jobs:
           brew install --build-from-source mskazemi/kube-q/kube-q
           kq --version
           kq --help > /dev/null
+          # Resources install without dependency resolution; refuse a stale pin.
+          "$(brew --prefix kube-q)/libexec/bin/python" -m pip check
           echo "Installed and runnable: $(kq --version)"
 
       - name: Commit
